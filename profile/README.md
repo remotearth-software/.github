@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://remotearth.ca">
-    <img src="https://remotearth.ca/og-image.png" alt="Remotearth Software. We build apps people actually keep." width="100%">
+    <img src="https://remotearth.ca/og-image.png?v=2" alt="Remotearth Software. Better apps for better days." width="100%">
   </a>
 </p>
 
 <p align="center">
-  <b>Simple solutions, global impact.</b><br>
-  An independent studio that designs, builds and maintains its own mobile and web apps:<br>
-  fast, private and made to last.
+  <b>Better apps for better days.</b><br>
+  Remotearth Software is an independent studio building carefully made mobile and web apps<br>
+  that make daily life simpler, safer and smoother.
 </p>
 
 <p align="center">
