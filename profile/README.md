@@ -1,11 +1,10 @@
 <p align="center">
   <a href="https://remotearth.ca">
-    <img src="https://remotearth.ca/og-image.png?v=2" alt="Remotearth Software. Better apps for better days." width="100%">
+    <img src="https://raw.githubusercontent.com/remotearth-software/.github/master/profile/remotearth-banner.png" alt="Remotearth Software. Better apps for better days. Carefully made tools that make daily life simpler, safer and smoother." width="100%">
   </a>
 </p>
 
 <p align="center">
-  <b>Better apps for better days.</b><br>
   Remotearth Software is an independent studio building carefully made mobile and web apps<br>
   that make daily life simpler, safer and smoother.
 </p>
